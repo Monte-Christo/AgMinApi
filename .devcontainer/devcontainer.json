@@ -3,14 +3,7 @@
 {
 	"name": "C# (.NET)",
 	"build": {
-		"dockerfile": "Dockerfile",
-		"args": { 
-			// Update 'VARIANT' to pick a .NET version and Debian release.
-			// Append a Debian release name to pin the OS version.
-			"VARIANT": "11.0-bookworm",
-			// Options
-			"NODE_VERSION": "lts/*"
-		}
+		"dockerfile": "Dockerfile"
 	},
 
 	// Configure tool-specific properties.
@@ -53,14 +46,16 @@
 	// Use 'postCreateCommand' to run commands after the container is created.
 	// "postCreateCommand": "dotnet restore",
 
-	// Comment out to connect as root instead. More info: https://aka.ms/vscode-remote/containers/non-root.
-	"remoteUser": "vscode",
+	"remoteUser": "root",
 	"features": {
 		"docker-in-docker": "latest",
 		"docker-from-docker": "latest",
 		"kubectl-helm-minikube": "latest",
 		"git": "latest",
 		"azure-cli": "latest",
-		"powershell": "latest"
+		"powershell": "latest",
+		"ghcr.io/devcontainers/features/node:1": {
+			"version": "lts"
+		}
 	}
 }
