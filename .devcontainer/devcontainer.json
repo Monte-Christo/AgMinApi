@@ -48,7 +48,6 @@
 
 	"remoteUser": "root",
 	"features": {
-		"docker-in-docker": "latest",
 		"docker-from-docker": "latest",
 		"kubectl-helm-minikube": "latest",
 		"git": "latest",
