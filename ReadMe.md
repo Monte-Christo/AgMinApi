@@ -17,4 +17,4 @@ az group create --name EKContainerRegRG --location westeurope
 az deployment group create --resource-group EKContainerRegRG --template-file ./.bicep/acr.bicep --parameters acrName=ekcontainerreg
 
 See also:
-https://github.com/Azure/azure-quickstart-templates/tree/master/quickstarts/microsoft.app/container-app-azurevote
+<https://github.com/Azure/azure-quickstart-templates/tree/master/quickstarts/microsoft.app/container-app-azurevote>

@@ -17,8 +17,8 @@
 		}
 	},
 
-	// Use 'forwardPorts' to make a list of ports inside the container available locally.
-	// "forwardPorts": [5000, 5001],
+	// Make the ASP.NET Core HTTP and HTTPS ports available locally.
+	"forwardPorts": [5010, 5011],
 
 	// [Optional] To reuse of your local HTTPS dev cert:
 	//
@@ -43,18 +43,16 @@
 	//    * If only using Remote - Containers with a local container, uncomment this line instead:
 	//      "mounts": [ "source=${env:HOME}${env:USERPROFILE}/.aspnet/https,target=/home/vscode/.aspnet/https,type=bind" ],
 
-	// Use 'postCreateCommand' to run commands after the container is created.
-	// "postCreateCommand": "dotnet restore",
+	// Restore dependencies after the container is created.
+	"postCreateCommand": "dotnet restore",
 
 	"remoteUser": "root",
 	"features": {
-		"docker-from-docker": "latest",
-		"kubectl-helm-minikube": "latest",
-		"git": "latest",
-		"azure-cli": "latest",
-		"powershell": "latest",
-		"ghcr.io/devcontainers/features/node:1": {
-			"version": "lts"
-		}
+		"ghcr.io/devcontainers/features/docker-outside-of-docker:1": {},
+		"ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {},
+		"ghcr.io/devcontainers/features/git:1": {},
+		"ghcr.io/devcontainers/features/azure-cli:1": {},
+		"ghcr.io/devcontainers/features/powershell:1": {},
+		"ghcr.io/devcontainers/features/node:1": {"version": "lts"}
 	}
 }
