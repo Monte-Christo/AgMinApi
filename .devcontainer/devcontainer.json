@@ -6,6 +6,14 @@
 		"dockerfile": "Dockerfile"
 	},
 
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-dotnettools.csdevkit"
+			]
+		}
+	},
+
 	// Make the ASP.NET Core HTTP and HTTPS ports available locally.
 	"forwardPorts": [5010, 5011],
 
