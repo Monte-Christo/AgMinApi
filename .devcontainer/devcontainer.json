@@ -6,17 +6,6 @@
 		"dockerfile": "Dockerfile"
 	},
 
-	// Configure tool-specific properties.
-	"customizations": {
-		// Configure properties specific to VS Code.
-		"vscode": {	
-			// Add the IDs of extensions you want installed when the container is created.
-			"extensions": [
-				"ms-dotnettools.csharp"
-			]
-		}
-	},
-
 	// Make the ASP.NET Core HTTP and HTTPS ports available locally.
 	"forwardPorts": [5010, 5011],
 
